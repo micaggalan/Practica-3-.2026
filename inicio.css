@@ -1,0 +1,12 @@
+body{
+    background-color: black;
+    color: white;
+}
+#importante{
+    color: rgb(153, 14, 14);
+}
+a{
+    display: block;
+    font-size: x-large;
+    color:blanchedalmond;
+}
